@@ -9,7 +9,7 @@ public class TC001_POOJITHAGOVINDTEST {
 	
 	public void tc001_POOJITHAGOVINDTEST() {
 		
-		Reporter.log("tc001_POOJITHAGOVINDTEST",true);
+//		Reporter.log("Tc001_POOJITHAGOVINDTEST",true);
 	}
 
 }
